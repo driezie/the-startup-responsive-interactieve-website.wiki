@@ -1,3 +1,7 @@
+<img width="2258" alt="coverenrise-github" src="https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/728b08be-4d24-4747-8207-0612c42db751">
+
+# Schetsen
+
 Ik heb 2 verschilende schetsen gemaakt. Eentje voor mobiel versie en eentje voor desktop versie. Deze wil ik gaan uitwerken door middel van programeren.
 
 Ik ben hier van plan om dit te hosten op github pages en gebruik te maken van tailwind omdat de opdrachtgever deze framework heeft geadviseerd om te gebruiken.
