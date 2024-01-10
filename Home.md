@@ -1,5 +1,4 @@
-
-<img width="2258" alt="coverenrise-github" src="https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/cdbdb64d-91e2-47ed-9a8a-6c48230cdcd1">
+<img width="2258" alt="coverenrise-github" src="https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/728b08be-4d24-4747-8207-0612c42db751">
 
 ## Wat is de opdrachtomschrijving?
 
