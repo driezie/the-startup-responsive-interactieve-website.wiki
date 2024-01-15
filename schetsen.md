@@ -1,5 +1,7 @@
 <img width="2258" alt="coverenrise-github" src="https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/728b08be-4d24-4747-8207-0612c42db751">
+
 ## Interaction
+
 ![interactiondesign](https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/0e64af9c-4013-439f-b469-0895513214f4)
 
 
