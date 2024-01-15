@@ -1,4 +1,7 @@
 <img width="2258" alt="coverenrise-github" src="https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/728b08be-4d24-4747-8207-0612c42db751">
+## Interaction
+![interactiondesign](https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/0e64af9c-4013-439f-b469-0895513214f4)
+
 
 # Schetsen
 
@@ -12,8 +15,7 @@ Bij de navbar wil ik het liefst nog de navbar houden zoals het nu zo is. Voor de
 
 Breakpoints komen op 50em en 75em. Deze kunnen nog veranderd worden als het ontwerp iets te anders scalled
 
-## Interaction
-![interactiondesign](https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/e3abe9ef-22c6-467b-91d1-615e5900b4b6)
+
 
 De footer heb ik nog niet uitgewerkt maar deze wil ik het liefst zo houden zoals deze nu is omdat deze de huistijl matcht
 <img width="2258" alt="coverenrise-github" src="https://github.com/driezie/the-startup-responsive-interactieve-website/assets/80174866/42a296c7-b444-4859-9e7b-e5bed1aee1ce">
