@@ -1,0 +1,1 @@
+We hebben ook een standup gehad met kaan. Hier hebben we een gesprek gehad over hoe ver we waren. Wat we al hadden gedaan en waar we de komende 2 weken nog aan de slag gaan. Ook mijn medestudenten hebben hetzelfde feedback en progress verteld. Deze informatie hebben we opgepakt voor de volgende weken zodat we dit project goed kunnen afronden.
